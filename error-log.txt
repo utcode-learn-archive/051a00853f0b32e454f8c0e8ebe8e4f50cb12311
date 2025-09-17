@@ -1,0 +1,14 @@
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[ERROR] Docusaurus server-side rendering could not render static page with path /exercise/lecture3/object-event/script.
+[ERROR] Docusaurus server-side rendering could not render static page with path /exercise/ryoma/script1.
+[ERROR] Unable to build website for locale en.
+[ERROR] Error: Failed to compile with errors.
+    at /home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/@docusaurus/core/lib/webpack/utils.js:180:24
+    at /home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/webpack/lib/MultiCompiler.js:554:14
+    at processQueueWorker (/home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/webpack/lib/MultiCompiler.js:491:6)
+    at processTicksAndRejections (node:internal/process/task_queues:78:11)
